@@ -2,7 +2,7 @@
 using Xunit;
 using Xunit.Abstractions;
 
-namespace UtilityLib.Tests;
+namespace UtilityLib.Tests.UData.ULinkedLists.USinglyLinkedList;
 
 public class USinglyLinkedListTests
 {

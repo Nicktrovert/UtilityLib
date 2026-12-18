@@ -53,7 +53,7 @@ Data types that could be added for the [`UData`](./UtilityLib/UData) namespace.
     - [x] `Ok()` and `Fail()`
     - [x] `IsSuccess` and `IsFailure`
     - [x] `Value` and `Error`
-    - [ ] Test state invariants
+    - [x] Test state invariants
   - [x] Value access
     - [x] `TryGetValue()`
     - [x] `TryGetError()`
