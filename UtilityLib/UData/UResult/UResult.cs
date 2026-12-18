@@ -1,5 +1,5 @@
-
 using System.Diagnostics.CodeAnalysis;
+using UtilityLib.UAttributes;
 
 namespace UtilityLib.UData.UResult;
 
@@ -173,5 +173,63 @@ public sealed partial class UResult<T, TError>
         }
 
         onFailure.Invoke(Error);
+    }
+
+    /// <summary>
+    /// Allows performing side effects without transforming the result.
+    /// Targets <typeparamref name="T" />.
+    /// </summary>
+    /// <param name="action">The action to perform on <typeparamref name="T" />.</param>
+    /// <returns>The unchanged <see cref="UResult{T, TError}" /> that this was called from.</returns>
+    [NotImplemented]
+    public UResult<T, TError> Tap(Action<T> action)
+    {
+        // TODO: Implement Tap
+        throw new NotImplementedException();
+    }
+
+    /// <summary>
+    /// Allows performing side effects without transforming the result.
+    /// Targets <typeparamref name="TError" />.
+    /// </summary>
+    /// <param name="action">The action to perform on <typeparamref name="TError" />.</param>
+    /// <returns>The unchanged <see cref="UResult{T, TError}" /> that this was called from.</returns>
+    [NotImplemented]
+    public UResult<T, TError> TapError(Action<TError> action)
+    {
+        // TODO: Implement TapError
+        throw new NotImplementedException();
+    }
+
+    /// <summary>
+    /// Transforms a failed <see cref="UResult{T, TError}" /> into a successful <see cref="UResult{T, TError}" />.
+    /// </summary>
+    /// <param name="recovery">The supplied function to recover the failure with </param>
+    /// <returns>A new <see cref="UResult{T, TError}" /> that is successful</returns>
+    [NotImplemented]
+    public UResult<T, TError> Recover(Func<TError, T> recovery)
+    {
+        // TODO: Implement Recover
+        throw new NotImplementedException();
+    }
+
+    /// <summary>
+    /// Allows recovery using another potentially unsuccessful operation.
+    /// </summary>
+    [NotImplemented]
+    public UResult<T, TError> OrElse(Func<TError, UResult<T, TError>> fallback)
+    {
+        // TODO: Implement OrElse
+        throw new NotImplementedException();
+    }
+
+    /// <summary>
+    /// Validates the successful <see cref="Value" against a condition. If the condition fails, the <see cref="UResult{T, TError}" becomes a failure.
+    /// </summary>
+    [NotImplemented]
+    public UResult<T, TError> Ensure(Func<T, bool> predicate, Func<T, TError> errorFactory)
+    {
+        // TODO: Implement Ensure
+        throw new NotImplementedException();
     }
 }
