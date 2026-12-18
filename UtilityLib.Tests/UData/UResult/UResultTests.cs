@@ -18,7 +18,8 @@ public class UResultTests
         return UResult<int, string>.Ok(a);
     }
 
-    private UResult<int, string> giveFail(string a){
+    private UResult<int, string> giveFail(string a)
+    {
         return UResult<int, string>.Fail(a);
     }
 
