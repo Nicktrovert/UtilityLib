@@ -54,7 +54,7 @@ Data types that could be added for the [`UData`](./UtilityLib/UData) namespace.
     - [x] `IsSuccess` and `IsFailure`
     - [x] `Value` and `Error`
     - [x] Test state invariants
-  - [x] Value access
+  - [ ] Value access
     - [x] `TryGetValue()`
     - [x] `TryGetError()`
     - [x] `Unwrap()`
@@ -62,7 +62,7 @@ Data types that could be added for the [`UData`](./UtilityLib/UData) namespace.
     - [x] `UnwrapOrElse()`
     - [x] nullable reference annotations
     - [ ] Write access related tests
-  - [x] Functional API
+  - [ ] Functional API
     - [x] `Map()`
     - [x] `MapError()`
     - [x] `Bind()`
@@ -75,12 +75,12 @@ Data types that could be added for the [`UData`](./UtilityLib/UData) namespace.
     - [ ] `OrElse()`
     - [ ] `Ensure()`
     - [ ] `UUnit` data type for `void` returns
-    - [ ] value based equality comparison `IEquatable<UResult<T, TError>>`
-      - [ ] `Equals(UResult<...> other)`
-      - [ ] `Equals(object? obj)`
-      - [ ] `GetHashCode()`
-      - [ ] `operator ==()`
-      - [ ] `operator !=()`
+    - [x] value based equality comparison `IEquatable<UResult<T, TError>>`
+      - [x] `Equals(UResult<...> other)`
+      - [x] `Equals(object? obj)`
+      - [x] `GetHashCode()`
+      - [x] `operator ==()`
+      - [x] `operator !=()`
   - [ ] Finalization
     - [ ] XML documentation
     - [ ] Markdown documentation
