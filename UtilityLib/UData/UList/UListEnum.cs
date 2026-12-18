@@ -15,7 +15,7 @@ public struct UListEnum<T> : IEnumerator
     private int position = -1;
 
     public UListEnum(T[] list) => _objects = list;
-    
+
     public bool MoveNext()
     {
         position++;

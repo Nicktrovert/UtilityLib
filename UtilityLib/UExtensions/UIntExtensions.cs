@@ -6,12 +6,12 @@ public static class UIntExtensions
     {
         return var % 2 != 0;
     }
-    
+
     public static bool IsEven(this int var)
     {
         return var % 2 == 0;
     }
-    
+
     public static bool IsPrime(this int var)
     {
         if (var == 2)
@@ -30,7 +30,7 @@ public static class UIntExtensions
 
         return true;
     }
-    
+
     public static bool IsFibonacci(this int var)
     {
         int a = 0;

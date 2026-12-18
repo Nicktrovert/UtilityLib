@@ -4,9 +4,9 @@ public partial struct UCircularLinkedList<T> : IULinkedList<T>
 {
     public UCircularLinkedList()
     {
-        
+
     }
-    
+
     public void AddFirst(T data)
     {
         throw new NotImplementedException();
@@ -43,7 +43,7 @@ public partial struct UCircularLinkedList<T> : IULinkedList<T>
     }
 
     public int Count { get; } = 0;
-    
+
     public T Get(int index)
     {
         throw new NotImplementedException();

@@ -16,7 +16,7 @@ public static class USort
                 return enumerable.BubbleSort(compare);
         }
     }
-    
+
     public static IEnumerable<T> BubbleSort<T>(this IEnumerable<T> enumerable, Func<T, T, bool> compare)
     {
         var list = enumerable.ToList();
@@ -67,7 +67,7 @@ public static class USort
         {
             T key = list[i];
             int j = i - 1;
-            
+
             while (j >= 0 && compare(key, list[j]))
             {
                 list[j + 1] = list[j];

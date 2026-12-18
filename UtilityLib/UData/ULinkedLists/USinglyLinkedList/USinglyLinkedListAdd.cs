@@ -3,7 +3,7 @@
 public partial struct USinglyLinkedList<T> : IULinkedList<T>
 {
     public void AddFirst(T data)
-    { 
+    {
         if (Count == 0)
         {
             this.Head = new USinglyLinkedListNode<T>(data);
@@ -79,7 +79,7 @@ public partial struct USinglyLinkedList<T> : IULinkedList<T>
         }
 
         Count++;
-        
+
         return;
     }
 }

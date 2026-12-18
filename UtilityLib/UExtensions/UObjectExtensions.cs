@@ -15,17 +15,17 @@ public static class UObjectExtensions
         var type = objectToCheck.GetType();
         return type.GetProperty(fieldName) != null;
     }
-    
+
     public static MethodInfo? TryGetMethod(this object objectToCheck, string methodName) => objectToCheck.HasMethod(methodName) ? objectToCheck.GetType().GetMethod(methodName) : null;
 
-    public static Action<T>? TryGetAction<T>(this object objectToCheck, string methodName) => 
-        objectToCheck.TryGetMethod(methodName) != null 
-            ? (Action<T>) Delegate.CreateDelegate(typeof(Action<T>), objectToCheck, objectToCheck.TryGetMethod(methodName)) 
+    public static Action<T>? TryGetAction<T>(this object objectToCheck, string methodName) =>
+        objectToCheck.TryGetMethod(methodName) != null
+            ? (Action<T>) Delegate.CreateDelegate(typeof(Action<T>), objectToCheck, objectToCheck.TryGetMethod(methodName))
             : null;
-    
-    public static Action? TryGetAction(this object objectToCheck, string methodName) => 
-        objectToCheck.TryGetMethod(methodName) != null 
-            ? (Action) Delegate.CreateDelegate(typeof(Action), objectToCheck, objectToCheck.TryGetMethod(methodName)) 
+
+    public static Action? TryGetAction(this object objectToCheck, string methodName) =>
+        objectToCheck.TryGetMethod(methodName) != null
+            ? (Action) Delegate.CreateDelegate(typeof(Action), objectToCheck, objectToCheck.TryGetMethod(methodName))
             : null;
 
     public static string TryGetString(this object objectToCheck, string fieldName)

@@ -29,7 +29,7 @@ public partial class UBinaryTree<T>
         // node found, no need to look further
         if (res1) return true;
 
-        // node is not found in left, 
+        // node is not found in left,
         // so recur on right subtree
         bool res2 = DoesNodeExist(node.Right, key);
 
@@ -47,8 +47,8 @@ public partial class UBinaryTree<T>
         // node found, no need to look further
         if (res1 != null) return res1;
 
-        // node is not found in left, 
-        // so recur on right subtree 
+        // node is not found in left,
+        // so recur on right subtree
         UBinaryTreeNode<T>? res2 = FindNodeByValue(node.Right, value);
 
         return res2;
@@ -61,7 +61,7 @@ public partial class UBinaryTree<T>
 
         // then recur on left subtree
         int res1 = GetSizeRecursor(node.Left);
- 
+
         // then recur on right subtree
         int res2 = GetSizeRecursor(node.Right);
 

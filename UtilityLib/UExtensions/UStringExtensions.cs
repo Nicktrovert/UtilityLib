@@ -18,14 +18,14 @@ public static class UStringExtensions
         var = new string(chars);
         return var;
     }
-    
+
     public static IList<string> UpperFirstChar(this IList<string> var)
     {
         foreach (var v in var)
             v.UpperFirstChar();
         return var;
     }
-    
+
     public static string UpperEachFirstChar(this string var, bool SymbolsAsWordSeperators = false)
     {
         string[] splitString;
@@ -41,7 +41,7 @@ public static class UStringExtensions
         var = string.Join(SymbolsAsWordSeperators ? "" : " ", splitString);
         return var;
     }
-    
+
     public static IList<string> UpperEachFirstChar(this IList<string> var, bool SymbolsAsWordSeperetaros = false)
     {
         var = var.Select(str => str.UpperEachFirstChar(SymbolsAsWordSeperetaros)).ToList();

@@ -25,7 +25,7 @@ public struct Enumerator<T> : IEnumerator
         this.Enumerable = enumerable;
         currentNode = this.Enumerable.Head;
     }
-    
+
     public bool MoveNext()
     {
         currentNode = currentNode.Next;

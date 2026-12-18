@@ -16,7 +16,7 @@ public partial struct UDistance : IFormattable
     {
         if (String.IsNullOrEmpty(format)) format = "G";
 
-        provider = provider ?? CultureInfo.CurrentCulture;
+        provider ??= CultureInfo.CurrentCulture;
 
         switch (format)
         {

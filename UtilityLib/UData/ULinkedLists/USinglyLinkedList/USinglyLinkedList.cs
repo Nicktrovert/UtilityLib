@@ -14,7 +14,7 @@ public partial struct USinglyLinkedList<T> : IULinkedList<T>
     {
         string returnString = "";
         int curIndex = 0;
-        
+
         foreach (var v in this)
         {
             returnString += $"[| {curIndex}: {v.ToString()} |]";
@@ -25,7 +25,7 @@ public partial struct USinglyLinkedList<T> : IULinkedList<T>
 
             curIndex++;
         }
-        
+
         return returnString;
     }
 }

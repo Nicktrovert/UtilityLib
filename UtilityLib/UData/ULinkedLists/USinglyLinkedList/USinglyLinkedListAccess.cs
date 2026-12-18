@@ -31,7 +31,7 @@ public partial struct USinglyLinkedList<T> : IULinkedList<T>
             {
                 return v;
             }
-            
+
             curIndex++;
         }
 
@@ -54,7 +54,7 @@ public partial struct USinglyLinkedList<T> : IULinkedList<T>
     public int IndexOf(T data)
     {
         int curIndex = 0;
-        
+
         foreach (var v in this)
         {
             if (v.Equals(data))

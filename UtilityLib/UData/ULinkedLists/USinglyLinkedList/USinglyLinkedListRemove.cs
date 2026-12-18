@@ -30,7 +30,7 @@ public partial struct USinglyLinkedList<T> : IULinkedList<T>
             RemoveFirst();
             return;
         }
-        
+
         USinglyLinkedListNode<T>? curNode = this.Head;
         int curIndex = 0;
 
@@ -48,7 +48,7 @@ public partial struct USinglyLinkedList<T> : IULinkedList<T>
         }
 
         Count--;
-        
+
         return;
     }
 
@@ -86,7 +86,7 @@ public partial struct USinglyLinkedList<T> : IULinkedList<T>
         }
 
         Count--;
-        
+
         return;
     }
 
@@ -124,7 +124,7 @@ public partial struct USinglyLinkedList<T> : IULinkedList<T>
             prev = curNode;
             curNode = curNode.Next;
         }
-        
+
         return;
     }
 }

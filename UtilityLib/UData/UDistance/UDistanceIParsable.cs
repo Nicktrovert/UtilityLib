@@ -22,7 +22,7 @@ public partial struct UDistance : IParsable<UDistance>
         if (format == " ") format = s[^0].ToString();
         else format = s[^1].ToString() + s[^0].ToString();
 
-        try 
+        try
         {
             return format switch
             {

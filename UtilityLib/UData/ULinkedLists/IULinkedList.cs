@@ -10,7 +10,7 @@ public interface IULinkedList<T>
     void RemoveLast();
     void RemoveAt(int index);
     void Remove(T data);
-    
+
     int Count { get; }
     T Get(int index);
     bool Contains(T data);

@@ -25,15 +25,15 @@ public partial struct UDistance
     public readonly decimal MegaMeter => _distance * (10 ^ 6);
     public readonly decimal GigaMeter => _distance * (10 ^ 9);
 
-    public void AddDistance(UDistance uDistance) => this._distance = this._distance + uDistance.Meter;
-    public void AddDistance(decimal distance) => this._distance = this._distance + distance;
-    public void AddDistance(float distance) => this._distance = this._distance + (decimal)distance;
-    public void AddDistance(double distance) => this._distance = this._distance + (decimal)distance;
-    public void AddDistance(int distance) => this._distance = this._distance + distance;
+    public void AddDistance(UDistance uDistance) => this._distance += uDistance.Meter;
+    public void AddDistance(decimal distance) => this._distance += distance;
+    public void AddDistance(float distance) => this._distance += (decimal)distance;
+    public void AddDistance(double distance) => this._distance += (decimal)distance;
+    public void AddDistance(int distance) => this._distance += distance;
 
-    public void SubtractDistance(UDistance uDistance) => this._distance = this._distance - uDistance.Meter;
-    public void SubtractDistance(decimal distance) => this._distance = this._distance - distance;
-    public void SubtractDistance(float distance) => this._distance = this._distance - (decimal)distance;
-    public void SubtractDistance(double distance) => this._distance = this._distance - (decimal)distance;
-    public void SubtractDistance(int distance) => this._distance = this._distance - distance;
+    public void SubtractDistance(UDistance uDistance) => this._distance -= uDistance.Meter;
+    public void SubtractDistance(decimal distance) => this._distance -= distance;
+    public void SubtractDistance(float distance) => this._distance -= (decimal)distance;
+    public void SubtractDistance(double distance) => this._distance -= (decimal)distance;
+    public void SubtractDistance(int distance) => this._distance -= distance;
 }

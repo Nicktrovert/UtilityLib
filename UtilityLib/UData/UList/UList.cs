@@ -12,7 +12,7 @@ public partial struct UList<T>
         get => (T) _content[index];
         set => _content[index] = value;
     }
-    
+
     public UList() => _content = new T[0];
 
     public UList(T[] objects)
@@ -73,7 +73,7 @@ public partial struct UList<T>
                 amount++;
             }
         }
-        
+
         return amount;
     }
 
@@ -102,7 +102,7 @@ public partial struct UList<T>
 
         _content = newlist;
     }
-    
+
     public void Remove(T obj, bool DeleteAll = false)
     {
         T[] newlist;
@@ -113,7 +113,7 @@ public partial struct UList<T>
         }
         else
         {
-            newlist = new T[_content.Length - 1];   
+            newlist = new T[_content.Length - 1];
         }
         for (int i = 0; i < newlist.Length; i++)
         {
