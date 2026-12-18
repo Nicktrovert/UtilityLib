@@ -7,6 +7,7 @@ Features to be implemented.
 Todo's regarding the general codebase
 
 - [ ] Restructure Data Structures and Data Types into individual namespaces
+- [ ] Refactor Tests into only `UtilityLib.Tests` and mirror `UtilityLib` folder structure
 
 ## Data Structures
 
@@ -45,6 +46,47 @@ Data types that could be added for the [`UData`](./UtilityLib/UData) namespace.
 - [ ] `UQuaternion` | Three-dimensional rotations
 - [ ] `UOptional<T>` | Explicit representation of optional values
 - [ ] `UResult<T, TError>` | Rust-style error handling
+  - [x] Core Implementation
+    - [x] create class
+    - [x] define fields
+    - [x] construction logic
+    - [x] `Ok()` and `Fail()`
+    - [x] `IsSuccess` and `IsFailure`
+    - [x] `Value` and `Error`
+    - [ ] Test state invariants
+  - [x] Value access
+    - [x] `TryGetValue()`
+    - [x] `TryGetError()`
+    - [x] `Unwrap()`
+    - [x] `UnwrapOr()`
+    - [x] `UnwrapOrElse()`
+    - [x] nullable reference annotations
+    - [ ] Write access related tests
+  - [x] Functional API
+    - [x] `Map()`
+    - [x] `MapError()`
+    - [x] `Bind()`
+    - [x] `Match<TResult>()`
+    - [x] `Match()` action overload
+    - [ ] Test chained operations and lazy delegate execution
+  - [ ] Extended functionality
+    - [ ] `Tap()` and `TapError()`
+    - [ ] `Recover()`
+    - [ ] `OrElse()`
+    - [ ] `Ensure()`
+    - [ ] `UUnit` data type for `void` returns
+    - [ ] value based equality comparison `IEquatable<UResult<T, TError>>`
+      - [ ] `Equals(UResult<...> other)`
+      - [ ] `Equals(object? obj)`
+      - [ ] `GetHashCode()`
+      - [ ] `operator ==()`
+      - [ ] `operator !=()`
+  - [ ] Finalization
+    - [ ] XML documentation
+    - [ ] Markdown documentation
+    - [ ] practical usage examples
+    - [ ] review nullability warnings
+    - [ ] run all unit tests
 
 ## Mathematical
 
