@@ -37,6 +37,58 @@ Data types that could be added for the [`UData`](./UtilityLib/UData) namespace.
 - [ ] `UDataSize` | Bytes, MB, MiB, GB, GiB
 - [ ] `UColor` | RGB, RGBA, HSL, HSV, HEX
 - [ ] `UFraction` | Exact fractional arithmetic
+  - [ ] Core Implementation
+    - [x] Create UFraction struct
+    - [x] Define fields and properties
+    - [x] Implement GCD and LCM in UtilityMath
+    - [x] Implement normalization logic
+    - [x] Implement constructors and sign normalization
+    - [x] Handle default(UFraction correctly)
+    - [x] Implement Zero and One constants
+    - [ ] Write construction and invariant tests
+  - [ ] Arithmetic
+    - [x] Implement addition
+    - [x] Implement subtraction
+    - [x] Implement multiplication
+    - [x] Implement division
+    - [x] Implement unary negation and unary plus
+    - [ ] Implement overflow-safe intermediate calculations
+    - [ ] Write arithmetic tests
+  - [ ] Equality and comparison
+    - [ ] Implement IEquatable
+    - [ ] Implement Equals() and GetHashCode()
+    - [ ] Implement equality operators
+    - [ ] Implement IComparable
+    - [ ] Implement relational operators
+    - [ ] Write equality and comparison tests
+  - [ ] Mathematical methods
+    - [ ] Implement Abs() and Reciprocal()
+    - [ ] Implement Pow() with exponentiation by squaring
+    - [ ] Implement Floor(), Ceiling() and Truncate()
+    - [ ] Implement Round()
+    - [ ] Implement Min(), Max() and Clamp()
+    - [ ] Write mathematical property tests
+  - [ ] Numerical conversions
+    - [ ] Implement implicit integer conversions
+    - [ ] Implement explicit numerical conversions
+    - [ ] Implement ToDouble(), ToDecimal() and integer conversions
+    - [ ] Implement exact FromDecimal()
+    - [ ] Implement FromDouble() using continued fractions
+    - [ ] Test conversion precision and overflow
+  - [ ] Parsing and formatting
+    - [ ] Implement IParsable
+    - [ ] Implement Parse() and TryParse()
+    - [ ] Consider ParseResult() using UResult
+    - [ ] Implement IFormattable
+    - [ ] Implement general, fraction, mixed and decimal formats
+    - [ ] Test culture-dependent formatting and parsing
+  - [ ] Finalization and extensions
+    - [ ] Add XML documentation
+    - [ ] Add Markdown documentation
+    - [ ] Implement selected generic math interfaces
+    - [ ] Consider mixed fraction utilities and collection extensions
+    - [ ] Review all overflow and default-value edge cases
+    - [ ] Run all tests
 - [ ] `UComplex` | Complex numbers
 - [ ] `UMatrix` | Matrix arithmetic and transformations
 - [ ] `URange<T>` | Generic intervals and range operations
