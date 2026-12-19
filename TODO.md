@@ -92,8 +92,8 @@ Data types that could be added for the [`UData`](./UtilityLib/UData) namespace.
 
 Utilities for [`UtilityMath`](./UtilityLib/UtilityMath.cs).
 
-- [ ] `Gcd(a, b)` | Greatest common divisor
-- [ ] `Lcm(a, b)` | Least common multiple
+- [x] `Gcd(a, b)` | Greatest common divisor
+- [x] `Lcm(a, b)` | Least common multiple
 - [ ] `Factorial(n)` | Factorial
 - [ ] `Binomial(n, k)` | Binomial coefficient
 - [ ] `PrimeFactors(n)` | Prime factorization
